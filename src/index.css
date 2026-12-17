@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Jost", system-ui, -apple-system, sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  --color-ivory: #FFFAF5;
+  --color-blush: #F8E6E3;
+  --color-plum: #4A2040;
+  --color-rose: #C98B8B;
+  --color-rose-dark: #B47373;
+  --color-sage: #C9D5C0;
+  --color-charcoal: #2B2329;
+  --color-muted: #7A6E74;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFFAF5;
+    color: #2B2329;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: #4A2040;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #4A2040;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+@keyframes fadeInGentle {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInGentle 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-in {
+    animation: none !important;
+  }
+}

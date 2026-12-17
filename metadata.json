@@ -1,0 +1,6 @@
+{
+  "name": "Evelyn Rose Weddings",
+  "description": "Full-service luxury wedding planning, floral design, and celebration studio serving Austin, Texas and destination couples across the United States.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
